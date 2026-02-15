@@ -1,3 +1,5 @@
+# Github URL: https://github.com/abhayagrahari8460/Video-Editor.git
+
 # Mini Video Editor
 
 Hi there! This is a simple video management tool I built using Next.js. It's designed to help you organize and edit video details easily. I've focused on making it feel smooth and responsive.
