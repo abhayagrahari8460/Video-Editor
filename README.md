@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Mini Video Editor
 
-## Getting Started
+Hi there! This is a simple video management tool I built using Next.js. It's designed to help you organize and edit video details easily. I've focused on making it feel smooth and responsive.
 
-First, run the development server:
+##  How to get it running
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Follow these simple steps to start the project on your computer:
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+1.  Download the project:
+    
+    git clone <repository-url>
+    cd assessment
+    
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+2.  Install what's needed:
+    npm install
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+3.  Start the app:
+    npm run dev
+    Now, just open [http://localhost:3000](http://localhost:3000) in your browser!
 
-## Learn More
+##  The Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+I used these tools to build the app:
+- Next.js: For the main structure and pages.
+- Redux: To keep track of all the video data in one place.
+- Tailwind CSS: To make everything look nice and clean.
+- Framer Motion: For those smooth hover effects and transitions.
+- Lucide React: For the icons you see throughout the app.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+##  Cool Features
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Video Library: A neat grid where you can see all your videos at once.
+- Search & Find: You can quickly search for a video or filter them by their status (like Draft or Published).
+- Detail Editor: Click on a video to change its title, description, and tags.
+- Auto-Save: Don't worry about refreshing! Your changes are saved automatically to your browser.
+- Feel & Flow: I've added loading animations and smooth page transitions so it doesn't feel clunky.
 
-## Deploy on Vercel
+##  A Few Notes (Assumptions)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Mock Data: I used a set of fake video data to start with, but the system is built so it can be easily connected to a real database later.
+- Local Storage: Your edits are saved in your browser's "Local Storage," which means they'll still be there if you close the tab.
+- Client Focus: Most of the logic happens right in your browser (Client-side) to keep things fast.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+Built with a focus on simplicity and clean code.
